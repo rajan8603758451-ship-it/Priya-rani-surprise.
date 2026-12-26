@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priya Rani - New Year Surprise</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#fff;background:radial-gradient(circle at top,#8e245f,#3a102e 65%,#1d0718);display:flex;align-items:center;justify-content:center;padding:22px;overflow-x:hidden}
+.card{width:min(100%,520px);text-align:center;padding:30px 22px;border:1px solid #f7b8d5;border-radius:26px;background:rgba(255,255,255,.09);box-shadow:0 15px 55px #16000f88}
+.roses{font-size:38px;letter-spacing:8px}.small{color:#ffd7e8;letter-spacing:2px}.title{font-size:clamp(30px,8vw,46px);margin:14px 0;color:#ffe2ef;text-shadow:0 0 18px #ff75b5}
+p{font-size:19px;line-height:1.65;color:#fff0f6}.btn{border:0;border-radius:30px;padding:15px 25px;font-size:17px;font-weight:bold;background:linear-gradient(90deg,#ff8fbd,#ffd0e2);color:#571637;cursor:pointer;margin-top:14px}
+#letter{display:none;margin-top:25px;padding:20px 16px;border-radius:18px;background:#ffffff17;border:1px solid #f5b4d0;animation:pop .6s ease}
+.names{font-size:21px;color:#ffd6e7;font-weight:bold;margin-top:20px}
+.heart{position:fixed;bottom:-30px;animation:float 8s linear infinite;opacity:.8;pointer-events:none}
+@keyframes float{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="roses">🌹 💖 🌹</div>
+  <div class="small">EK CHHOTI SI KHUSHI TUMHARE LIYE</div>
+  <h1 class="title">Happy New Year 2027</h1>
+  <h2>Priya Rani ❤️</h2>
+  <p>तुम्हारे लिए एक छोटा-सा सरप्राइज है।<br>इसे खोलकर देखो… 🎁</p>
+  <button class="btn" onclick="document.getElementById('letter').style.display='block';this.style.display='none'">🎁 Open Your Surprise</button>
+  <div id="letter">
+    <div style="font-size:34px">💌 🌷 💞</div>
+    <h2 style="color:#ffe0ed">मेरी प्यारी प्रिया रानी</h2>
+    <p>नया साल तुम्हारे जीवन में ढेर सारी खुशियाँ, प्यार और सफलता लेकर आए। तुम्हारी हर सुबह मुस्कान से शुरू हो और हर शाम सुकून से भरी हो।</p>
+    <p>तुम्हारी मुस्कान हमेशा बनी रहे और तुम्हारे सारे अच्छे सपने पूरे हों। यह छोटा-सा सरप्राइज सिर्फ तुम्हारे लिए है। ❤️</p>
+    <div class="names">Rajan Kumar ❤️ Priya Rani Kumari</div>
+    <p style="font-size:16px;color:#ffd6e7">ढेर सारी शुभकामनाएँ! 🥰</p>
+  </div>
+  <div class="roses" style="margin-top:24px">✨ 🌹 ✨</div>
+</div>
+<script>
+for(let i=0;i<16;i++){let h=document.createElement('div');h.className='heart';h.textContent=['💗','💕','🌸','✨'][i%4];h.style.left=(Math.random()*100)+'vw';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(16+Math.random()*18)+'px';document.body.appendChild(h)}
+</script>
+</body>
+</html>
